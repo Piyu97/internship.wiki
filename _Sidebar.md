@@ -1,1 +1,1 @@
-### # Creating a sidebar
+### Creating a sidebar
