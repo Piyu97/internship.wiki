@@ -1,1 +1,1 @@
-### Welcome to the internship wiki!
+# Welcome to the internship wiki!
